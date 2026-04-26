@@ -1,0 +1,25 @@
+# Build output
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+.metadata
+.cproject
+.project
+.mxproject
+.launch
+
+# HAL drivers (regenerate via STM32CubeMX from .ioc)
+Drivers/
+Middlewares/
+
+# External libraries (not included, see README)
+scheduler.h
+scheduler.c
+stm32_tm1637.h
+stm32_tm1637.c
+
+# OS
+Thumbs.db
+.DS_Store
